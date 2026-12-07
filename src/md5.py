@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
-import math
 import argparse
+import math
 
 class MD5Hash:
     def __init__(self, A, B, C, D):
