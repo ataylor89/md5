@@ -6,8 +6,8 @@ md5.py
 
 Example:
 
-    # cd to the part7_md5 directory
-    % cd ~/Github/cryptography_tutorial/part7_md5
+    # cd to the src directory
+    % cd ~/Github/md5/src
 
     # Bring up the help menu
     % python md5.py -h
@@ -58,8 +58,8 @@ MD5.java
 
 Example:
 
-    # cd to the part7_md5 directory
-    % cd ~/Github/cryptography_tutorial/part7_md5
+    # cd to the src directory
+    % cd ~/Github/md5/src
 
     # Compile the Java source code into bytecode
     % javac MD5.java
